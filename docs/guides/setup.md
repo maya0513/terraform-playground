@@ -35,10 +35,10 @@ mise exec -- node --version
 mise run lesson:list
 ```
 
-`mise trust` はプロジェクトのタスクと設定を信頼する操作、`mise install` は固定バージョンの導入です。
+`mise trust` はプロジェクトのタスクと設定を信頼する操作、`mise install` はツールの導入です。
 Terraform・AWS CLI・Node.js・pnpmをmiseで管理し、グローバル設定は変更しません。
 pnpmはTypeScriptの型検査用ツールとアプリの依存関係をロックファイルどおりに導入します。
-Node.jsは24.22.0、対応範囲は `>=24.22.0 <25`、TypeScriptのtargetとlibは `ESNext` です。
+Node.jsはLTS、pnpm・Terraform・AWS CLIは最新版を使います。TypeScriptのtargetとlibは `ESNext` です。
 PythonをPCへ導入する必要はありません。Moto内部の実装言語は、教材の実行言語とは別です。
 
 ## コマンドの読み方

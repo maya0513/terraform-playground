@@ -1,8 +1,8 @@
 [tools]
-terraform = "1.16.6"
-awscli = "2.38.1"
-node = "24.22.0"
-pnpm = "12.11.2"
+terraform = "latest"
+awscli = "latest"
+node = "lts"
+pnpm = "latest"
 
 # このフォルダ内だけで使う、Moto専用のダミー設定です。
 [env]

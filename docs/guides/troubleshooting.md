@@ -33,7 +33,7 @@ mise exec -- node --version
 mise exec -- pnpm install --frozen-lockfile
 ```
 
-24.22.0になっていることを確認し、プロジェクトのルートからmiseタスクを実行します。
+LTS版になっていることを確認し、プロジェクトのルートからmiseタスクを実行します。
 この教材はNode.jsのTypeScript直接実行を使います。設定はtarget/libがESNext、モジュールがNodeNextです。
 
 ## ポートが使用中

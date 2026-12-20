@@ -100,15 +100,15 @@ AWS教材のplan/applyはMotoへの接続確認も行い、停止中に消失と
 
 ## バージョンと実行言語
 
-| 部品 | 固定バージョン |
+| 部品 | バージョン |
 | --- | --- |
-| Terraform / AWS CLI | 1.16.6 / 2.38.1 |
-| Node.js / pnpm | 24.22.0 / 12.11.2 |
+| Terraform / AWS CLI | latest |
+| Node.js / pnpm | lts / latest |
 | local / aws / Dockerプロバイダー | 2.9.1 / 6.69.0 / 4.6.0 |
 | Moto | 5.2.4 |
 
 アプリ、ワーカー、管理・検証スクリプトはTypeScript。Node.jsの直接実行を使います。
-ルートとアプリのengines.nodeは `>=24.22.0 <25`、target/libはESNext、moduleはNodeNextです。
+アプリのengines.nodeは `>=24.22.0 <25`、target/libはESNext、moduleはNodeNextです。
 TypeScriptなどの正確な依存版はpackage.jsonとpnpm-lock.yaml、イメージ名はcatalog.jsonに記録します。
 Dockerfile・Terraform内のサービス画像も固定バージョンです。ブラウザーへ配信する静的ファイルはHTML/CSS/JavaScriptです。
 
